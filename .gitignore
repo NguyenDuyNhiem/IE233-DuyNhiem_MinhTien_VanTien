@@ -1,0 +1,28 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Microsoft Office temporary / lock files & draft PDF previews
+~$*.docx
+~$*.pptx
+*.tmp
+.localmcp/
+
+# Internal AI / IDE coordination & local doc-build tools
+.agents/
+AGENTS.md
+HANDOFF.md
+TASKLIST.md
+docs/
+assets/
+build_report_docx.py
+build_slides_pptx.py
+audit_deliverables.py
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
