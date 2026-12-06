@@ -1,0 +1,146 @@
+{
+  "bipartite_graph": {
+    "num_nodes": 15207,
+    "num_edges": 67368,
+    "avg_degree": 8.86,
+    "user_deg_mean": 12.79,
+    "user_deg_median": 8.0,
+    "user_deg_max": 537,
+    "item_deg_mean": 6.78,
+    "item_deg_median": 4.0,
+    "item_deg_max": 253,
+    "num_connected_components": 1,
+    "gcc_size": 15207,
+    "gcc_ratio_pct": 100.0,
+    "power_law_user_alpha": 2.096,
+    "power_law_user_r2": 0.8924,
+    "power_law_item_alpha": 2.255,
+    "power_law_item_r2": 0.9333
+  },
+  "item_item_graph": {
+    "num_nodes": 9938,
+    "num_edges": 43357,
+    "avg_degree": 8.725,
+    "avg_clustering": 0.2695,
+    "transitivity": 0.0829,
+    "num_connected_components": 1,
+    "gcc_size": 9938,
+    "gcc_ratio_pct": 100.0,
+    "est_avg_shortest_path": 4.437,
+    "num_communities_louvain": 21,
+    "modularity_q": 0.6094,
+    "top5_community_sizes": [
+      1417,
+      1035,
+      968,
+      933,
+      586
+    ]
+  },
+  "centrality_summary_gcc": {
+    "degree_mean": 0.00088,
+    "degree_max": 0.05555,
+    "betweenness_mean": 0.00035,
+    "betweenness_max": 0.21647,
+    "eigenvector_max": 0.59671,
+    "pagerank_max": 0.00538
+  },
+  "key_players_top8": [
+    {
+      "item_idx": 7690,
+      "asin": "B00CZF8B68",
+      "label": "B00CZF8B68 [MP3 Music] — Four Stars",
+      "degree": 552,
+      "degree_centrality": 0.05555,
+      "betweenness_centrality": 0.21647,
+      "closeness_centrality": 0.37258,
+      "eigenvector_centrality": 0.59671,
+      "pagerank": 0.00538,
+      "clustering_coeff": 0.0055
+    },
+    {
+      "item_idx": 8452,
+      "asin": "B00JLJ185C",
+      "label": "B00JLJ185C [MP3 Music] — Today's best slow jam.",
+      "degree": 270,
+      "degree_centrality": 0.02717,
+      "betweenness_centrality": 0.05006,
+      "closeness_centrality": 0.32339,
+      "eigenvector_centrality": 0.09758,
+      "pagerank": 0.00263,
+      "clustering_coeff": 0.0104
+    },
+    {
+      "item_idx": 7011,
+      "asin": "B0092MKTWQ",
+      "label": "B0092MKTWQ [MP3 Music] — Awesome song!  Love this band!",
+      "degree": 203,
+      "degree_centrality": 0.02043,
+      "betweenness_centrality": 0.03487,
+      "closeness_centrality": 0.31799,
+      "eigenvector_centrality": 0.10863,
+      "pagerank": 0.00196,
+      "clustering_coeff": 0.012
+    },
+    {
+      "item_idx": 7867,
+      "asin": "B00EH49FRE",
+      "label": "B00EH49FRE [MP3 Music] — Generically catchy",
+      "degree": 207,
+      "degree_centrality": 0.02083,
+      "betweenness_centrality": 0.05918,
+      "closeness_centrality": 0.33682,
+      "eigenvector_centrality": 0.14627,
+      "pagerank": 0.00195,
+      "clustering_coeff": 0.0131
+    },
+    {
+      "item_idx": 8837,
+      "asin": "B00NJMNLRK",
+      "label": "B00NJMNLRK [MP3 Music] — Five Stars",
+      "degree": 158,
+      "degree_centrality": 0.0159,
+      "betweenness_centrality": 0.01983,
+      "closeness_centrality": 0.29299,
+      "eigenvector_centrality": 0.03378,
+      "pagerank": 0.00156,
+      "clustering_coeff": 0.0175
+    },
+    {
+      "item_idx": 7508,
+      "asin": "B00BWGHIHY",
+      "label": "B00BWGHIHY [MP3 Music] — Exceptional, Unique New Single from Thicke",
+      "degree": 139,
+      "degree_centrality": 0.01399,
+      "betweenness_centrality": 0.02866,
+      "closeness_centrality": 0.31936,
+      "eigenvector_centrality": 0.10937,
+      "pagerank": 0.00135,
+      "clustering_coeff": 0.0171
+    },
+    {
+      "item_idx": 9641,
+      "asin": "B0170K9UTO",
+      "label": "B0170K9UTO [MP3 Music] — I am so glad she has come out with new mus",
+      "degree": 136,
+      "degree_centrality": 0.01369,
+      "betweenness_centrality": 0.03069,
+      "closeness_centrality": 0.31196,
+      "eigenvector_centrality": 0.03657,
+      "pagerank": 0.00133,
+      "clustering_coeff": 0.0099
+    },
+    {
+      "item_idx": 7429,
+      "asin": "B00B9ZI5PC",
+      "label": "B00B9ZI5PC [MP3 Music] — love this song",
+      "degree": 120,
+      "degree_centrality": 0.01208,
+      "betweenness_centrality": 0.01031,
+      "closeness_centrality": 0.26605,
+      "eigenvector_centrality": 0.0087,
+      "pagerank": 0.00119,
+      "clustering_coeff": 0.0238
+    }
+  ]
+}
