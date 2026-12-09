@@ -1,0 +1,14 @@
+{
+  "emb_dim": 64,
+  "num_items": 9938,
+  "lgcn_train_sec": 93.42,
+  "sage_train_sec": 53.84,
+  "raw_data_kb": 35382.59,
+  "raw_data_mb": 34.55,
+  "item_emb_fp32_kb": 2484.5,
+  "item_emb_fp16_kb": 1242.25,
+  "item_emb_int8_kb": 640.54,
+  "saving_fp32_pct": 92.98,
+  "saving_fp16_pct": 96.49,
+  "saving_int8_pct": 98.19
+}
