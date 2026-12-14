@@ -1,0 +1,40 @@
+{
+  "primary_variant": "1-hop INT8",
+  "user_index": 232,
+  "user_id_raw": "A16C4WEP3NSNWL",
+  "cloud_history_count": 10,
+  "cloud_history_sample": [
+    "B005I899A6 [MP3 Music] — I like classical music and this is a good ",
+    "B005I8D8IK [MP3 Music] — Worth it just for the 1812, plus 49 other ",
+    "B006WQDEEA [MP3 Music] — A-Plus"
+  ],
+  "recent_local_1hop_items": [
+    "B00BRUYUAS [MP3 Music] — Easy listening",
+    "B00LWC6P1S [MP3 Music] — Absolutely Awesome, Song of the Summer!",
+    "B00SZQ487M [MP3 Music] — Four Stars"
+  ],
+  "ground_truth_asin": "B00V94HFI6",
+  "ground_truth_label": "B00V94HFI6 [MP3 Music] — Five Stars",
+  "cosine_sim_cloud_vs_recent": -0.1795,
+  "cloud_only_rank": 100,
+  "device_cloud_primary_rank": 1,
+  "device_cloud_1hop_rank": 1,
+  "device_cloud_2hop_rank": 1,
+  "learned_gamma_u": 0.9996,
+  "learned_gamma_1hop": 0.9996,
+  "learned_gamma_2hop": 0.9991,
+  "cloud_only_top5": [
+    "B00BZM46XE [MP3 Music] — Good study/background music collection",
+    "B002WMP162 [MP3 Music] — An insane deal",
+    "B002FIH3UK [MP3 Music] — Five Stars",
+    "B0058ORW8G [MP3 Music] — good sample",
+    "B009D0M3O4 [Unknown] — Another very talented woman bought on Amaz"
+  ],
+  "device_cloud_top5": [
+    "B00V94HFI6 [MP3 Music] — Five Stars",
+    "B00137X91G [MP3 Music] — great song",
+    "B001KQJWAM [MP3 Music] — B gets a \"B\".",
+    "B000WTUYM8 [MP3 Music] — GOOD MUSIC",
+    "B00YIAXH58 [MP3 Music] — Five Stars"
+  ]
+}
