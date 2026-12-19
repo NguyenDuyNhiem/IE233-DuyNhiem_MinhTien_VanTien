@@ -1,40 +1,60 @@
 {
   "primary_variant": "1-hop INT8",
-  "user_index": 232,
-  "user_id_raw": "A16C4WEP3NSNWL",
-  "cloud_history_count": 10,
+  "user_index": 4751,
+  "user_id_raw": "AJUX54YLEM354",
+  "cloud_history_count": 5,
   "cloud_history_sample": [
-    "B005I899A6 [MP3 Music] — I like classical music and this is a good ",
-    "B005I8D8IK [MP3 Music] — Worth it just for the 1812, plus 49 other ",
-    "B006WQDEEA [MP3 Music] — A-Plus"
+    "B002SE76QW [MP3 Music] — Review for Whip It MP3 by Devo",
+    "B001OHINO8 [MP3 Music] — THE Rock and Roll song",
+    "B00ARU0O5O [MP3 Music] — Awesome"
   ],
   "recent_local_1hop_items": [
-    "B00BRUYUAS [MP3 Music] — Easy listening",
-    "B00LWC6P1S [MP3 Music] — Absolutely Awesome, Song of the Summer!",
-    "B00SZQ487M [MP3 Music] — Four Stars"
+    "B0012286U6 [MP3 Music] — Classic psychadelia",
+    "B00129GB8I [MP3 Music] — I love this song.",
+    "B00BWGHIHY [MP3 Music] — Exceptional, Unique New Single from Thicke"
   ],
-  "ground_truth_asin": "B00V94HFI6",
-  "ground_truth_label": "B00V94HFI6 [MP3 Music] — Five Stars",
-  "cosine_sim_cloud_vs_recent": -0.1795,
+  "recent_local_1hop_asins": [
+    "B0012286U6",
+    "B00129GB8I",
+    "B00BWGHIHY"
+  ],
+  "test_gap_days": 0.0,
+  "ground_truth_asin": "B00CZF8B68",
+  "ground_truth_label": "B00CZF8B68 [MP3 Music] — Four Stars",
+  "cosine_sim_cloud_vs_recent": -0.1124,
   "cloud_only_rank": 100,
   "device_cloud_primary_rank": 1,
   "device_cloud_1hop_rank": 1,
-  "device_cloud_2hop_rank": 1,
-  "learned_gamma_u": 0.9996,
-  "learned_gamma_1hop": 0.9996,
-  "learned_gamma_2hop": 0.9991,
+  "device_cloud_2hop_rank": 5,
+  "learned_gamma_u": 0.8351,
+  "learned_gamma_1hop": 0.8351,
+  "learned_gamma_2hop": 0.6321,
   "cloud_only_top5": [
-    "B00BZM46XE [MP3 Music] — Good study/background music collection",
-    "B002WMP162 [MP3 Music] — An insane deal",
-    "B002FIH3UK [MP3 Music] — Five Stars",
-    "B0058ORW8G [MP3 Music] — good sample",
-    "B009D0M3O4 [Unknown] — Another very talented woman bought on Amaz"
+    "B00136LRMU [MP3 Music] — Five Stars",
+    "B001226F2W [MP3 Music] — Five Stars",
+    "B00122MSXW [MP3 Music] — good buy",
+    "B001227LXY [MP3 Music] — Five Stars",
+    "B00KSYG33G [MP3 Music] — standout song"
+  ],
+  "cloud_only_top5_asins": [
+    "B00136LRMU",
+    "B001226F2W",
+    "B00122MSXW",
+    "B001227LXY",
+    "B00KSYG33G"
   ],
   "device_cloud_top5": [
-    "B00V94HFI6 [MP3 Music] — Five Stars",
-    "B00137X91G [MP3 Music] — great song",
-    "B001KQJWAM [MP3 Music] — B gets a \"B\".",
-    "B000WTUYM8 [MP3 Music] — GOOD MUSIC",
-    "B00YIAXH58 [MP3 Music] — Five Stars"
+    "B00CZF8B68 [MP3 Music] — Four Stars",
+    "B00LWC6P1S [MP3 Music] — Absolutely Awesome, Song of the Summer!",
+    "B000T1EJ0W [MP3 Music] — Great Song for Workout - Running Playlists",
+    "B00137KNCE [MP3 Music] — Wow, I love this movie, and the lat Patric",
+    "B007B6VOII [MP3 Music] — Love it"
+  ],
+  "device_cloud_top5_asins": [
+    "B00CZF8B68",
+    "B00LWC6P1S",
+    "B000T1EJ0W",
+    "B00137KNCE",
+    "B007B6VOII"
   ]
 }
