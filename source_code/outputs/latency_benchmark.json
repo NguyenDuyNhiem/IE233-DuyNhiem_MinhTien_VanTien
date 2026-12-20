@@ -1,0 +1,41 @@
+{
+  "num_items_catalog": 10210,
+  "num_users_sampled": 100,
+  "num_users_chunked_sampled": 20,
+  "tflite_100cands": {
+    "mean_ms": 0.0776,
+    "median_ms": 0.0733,
+    "p95_ms": 0.0868,
+    "min_ms": 0.0697,
+    "max_ms": 0.2302
+  },
+  "full_catalog_single_pass_total": {
+    "mean_ms": 0.1617,
+    "median_ms": 0.1309,
+    "p95_ms": 0.2608,
+    "min_ms": 0.1128,
+    "max_ms": 1.5414
+  },
+  "full_catalog_single_pass_tflite": {
+    "mean_ms": 0.0606,
+    "median_ms": 0.0565,
+    "p95_ms": 0.0833,
+    "min_ms": 0.0515,
+    "max_ms": 0.1471
+  },
+  "full_catalog_single_pass_dot": {
+    "mean_ms": 0.1011,
+    "median_ms": 0.0745,
+    "p95_ms": 0.1684,
+    "min_ms": 0.0605,
+    "max_ms": 1.4435
+  },
+  "full_catalog_chunked_100": {
+    "mean_ms": 6.7078,
+    "median_ms": 5.6782,
+    "p95_ms": 10.0603,
+    "min_ms": 5.2602,
+    "max_ms": 15.786
+  },
+  "hardware": "CPU (Windows, single-thread Python/TFLite/NumPy)"
+}

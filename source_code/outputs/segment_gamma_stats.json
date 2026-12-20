@@ -1,68 +1,206 @@
 {
   "primary_variant": "1-hop INT8",
-  "cosine_threshold_35pct": 0.3333,
+  "cosine_threshold_35pct": 0.3836,
+  "best_fixed_gamma_dev_val": 0.8,
   "tie_sensitivity": {
-    "popularity_tie_rate_pct": 81.89,
+    "popularity_tie_rate_pct": 75.56,
     "popularity_strict_gt": {
-      "Recall@5": 0.1528,
-      "NDCG@5": 0.1072,
-      "Recall@10": 0.2382,
-      "NDCG@10": 0.1345
+      "Recall@5": 0.2216,
+      "NDCG@5": 0.1558,
+      "Recall@10": 0.3205,
+      "NDCG@10": 0.1874
     },
     "popularity_conservative_ge": {
-      "Recall@5": 0.1441,
-      "NDCG@5": 0.1018,
-      "Recall@10": 0.2203,
-      "NDCG@10": 0.1262
+      "Recall@5": 0.2086,
+      "NDCG@5": 0.1477,
+      "Recall@10": 0.2959,
+      "NDCG@10": 0.1757
+    },
+    "device_only_tie_rate_pct": 43.54,
+    "device_only_strict_gt": {
+      "Recall@5": 0.2328,
+      "NDCG@5": 0.1635,
+      "Recall@10": 0.3291,
+      "NDCG@10": 0.1945
+    },
+    "device_only_conservative_ge": {
+      "Recall@5": 0.2289,
+      "NDCG@5": 0.1608,
+      "Recall@10": 0.3213,
+      "NDCG@10": 0.1905
+    },
+    "all_models": {
+      "popularity": {
+        "tie_rate_pct": 75.56,
+        "strict_gt": {
+          "Recall@5": 0.2216,
+          "NDCG@5": 0.1558,
+          "Recall@10": 0.3205,
+          "NDCG@10": 0.1874
+        },
+        "conservative_ge": {
+          "Recall@5": 0.2086,
+          "NDCG@5": 0.1477,
+          "Recall@10": 0.2959,
+          "NDCG@10": 0.1757
+        }
+      },
+      "device_only": {
+        "tie_rate_pct": 43.54,
+        "strict_gt": {
+          "Recall@5": 0.2328,
+          "NDCG@5": 0.1635,
+          "Recall@10": 0.3291,
+          "NDCG@10": 0.1945
+        },
+        "conservative_ge": {
+          "Recall@5": 0.2289,
+          "NDCG@5": 0.1608,
+          "Recall@10": 0.3213,
+          "NDCG@10": 0.1905
+        }
+      },
+      "cloud_graphsage": {
+        "tie_rate_pct": 0.0,
+        "strict_gt": {
+          "Recall@5": 0.3131,
+          "NDCG@5": 0.2124,
+          "Recall@10": 0.4567,
+          "NDCG@10": 0.2588
+        },
+        "conservative_ge": {
+          "Recall@5": 0.3131,
+          "NDCG@5": 0.2124,
+          "Recall@10": 0.4567,
+          "NDCG@10": 0.2588
+        }
+      },
+      "cloud_lightgcn": {
+        "tie_rate_pct": 0.0,
+        "strict_gt": {
+          "Recall@5": 0.4164,
+          "NDCG@5": 0.2975,
+          "Recall@10": 0.5438,
+          "NDCG@10": 0.3385
+        },
+        "conservative_ge": {
+          "Recall@5": 0.4164,
+          "NDCG@5": 0.2975,
+          "Recall@10": 0.5438,
+          "NDCG@10": 0.3385
+        }
+      },
+      "fixed_gamma_0.80": {
+        "tie_rate_pct": 0.0,
+        "strict_gt": {
+          "Recall@5": 0.4853,
+          "NDCG@5": 0.3551,
+          "Recall@10": 0.6097,
+          "NDCG@10": 0.3953
+        },
+        "conservative_ge": {
+          "Recall@5": 0.4853,
+          "NDCG@5": 0.3551,
+          "Recall@10": 0.6097,
+          "NDCG@10": 0.3953
+        }
+      },
+      "dc_1hop_int8": {
+        "tie_rate_pct": 0.0,
+        "strict_gt": {
+          "Recall@5": 0.5045,
+          "NDCG@5": 0.3735,
+          "Recall@10": 0.6207,
+          "NDCG@10": 0.411
+        },
+        "conservative_ge": {
+          "Recall@5": 0.5045,
+          "NDCG@5": 0.3735,
+          "Recall@10": 0.6207,
+          "NDCG@10": 0.411
+        }
+      },
+      "dc_2hop_int8": {
+        "tie_rate_pct": 0.0,
+        "strict_gt": {
+          "Recall@5": 0.4894,
+          "NDCG@5": 0.3604,
+          "Recall@10": 0.6166,
+          "NDCG@10": 0.4016
+        },
+        "conservative_ge": {
+          "Recall@5": 0.4894,
+          "NDCG@5": 0.3604,
+          "Recall@10": 0.6166,
+          "NDCG@10": 0.4016
+        }
+      }
     }
   },
+  "gamma_distribution_1hop": {
+    "min": 0.2194,
+    "p10": 0.5889,
+    "median": 0.7699,
+    "mean": 0.7514,
+    "std": 0.1194,
+    "p90": 0.8838,
+    "max": 0.9829,
+    "pct_gt_095": 0.67,
+    "pct_gt_099": 0.0
+  },
   "high_drift": {
-    "count": 1844,
+    "count": 1876,
     "pct": 35.0,
-    "gamma_mean": 0.8915,
-    "gamma_1h_mean": 0.8915,
-    "gamma_2h_mean": 0.7564,
-    "cloud_r10": 0.3422,
-    "cloud_n10": 0.1784,
-    "dev_r10": 0.2289,
-    "dev_n10": 0.1346,
-    "dc_primary_r10": 0.3872,
-    "dc_primary_n10": 0.2383,
-    "dc1h_r10": 0.3872,
-    "dc1h_n10": 0.2383,
-    "dc2h_r10": 0.3905,
-    "dc2h_n10": 0.2338
+    "gamma_mean": 0.7736,
+    "gamma_1h_mean": 0.7736,
+    "gamma_2h_mean": 0.5534,
+    "cloud_r10": 0.3545,
+    "cloud_n10": 0.1963,
+    "dev_r10": 0.3012,
+    "dev_n10": 0.1767,
+    "fixed_gamma_r10": 0.4899,
+    "fixed_gamma_n10": 0.2964,
+    "dc_primary_r10": 0.5,
+    "dc_primary_n10": 0.3114,
+    "dc1h_r10": 0.5,
+    "dc1h_n10": 0.3114,
+    "dc2h_r10": 0.4936,
+    "dc2h_n10": 0.2998
   },
   "stable": {
-    "count": 3425,
+    "count": 3484,
     "pct": 65.0,
-    "gamma_mean": 0.7473,
-    "gamma_1h_mean": 0.7473,
-    "gamma_2h_mean": 0.6504,
-    "cloud_r10": 0.5828,
-    "cloud_n10": 0.3603,
-    "dev_r10": 0.2791,
-    "dev_n10": 0.156,
-    "dc_primary_r10": 0.6126,
-    "dc_primary_n10": 0.3995,
-    "dc1h_r10": 0.6126,
-    "dc1h_n10": 0.3995,
-    "dc2h_r10": 0.6026,
-    "dc2h_n10": 0.3913
+    "gamma_mean": 0.7395,
+    "gamma_1h_mean": 0.7395,
+    "gamma_2h_mean": 0.5391,
+    "cloud_r10": 0.6458,
+    "cloud_n10": 0.415,
+    "dev_r10": 0.3441,
+    "dev_n10": 0.2041,
+    "fixed_gamma_r10": 0.6742,
+    "fixed_gamma_n10": 0.4485,
+    "dc_primary_r10": 0.6857,
+    "dc_primary_n10": 0.4647,
+    "dc1h_r10": 0.6857,
+    "dc1h_n10": 0.4647,
+    "dc2h_r10": 0.6828,
+    "dc2h_n10": 0.4564
   },
   "overall": {
-    "gamma_mean": 0.7978,
-    "gamma_1h_mean": 0.7978,
-    "gamma_2h_mean": 0.6875,
-    "cloud_r10": 0.4986,
-    "cloud_n10": 0.2967,
-    "dev_r10": 0.2615,
-    "dev_n10": 0.1485,
-    "dc_primary_r10": 0.5337,
-    "dc_primary_n10": 0.3431,
-    "dc1h_r10": 0.5337,
-    "dc1h_n10": 0.3431,
-    "dc2h_r10": 0.5284,
-    "dc2h_n10": 0.3361
+    "gamma_mean": 0.7514,
+    "gamma_1h_mean": 0.7514,
+    "gamma_2h_mean": 0.5441,
+    "cloud_r10": 0.5438,
+    "cloud_n10": 0.3385,
+    "dev_r10": 0.3291,
+    "dev_n10": 0.1945,
+    "fixed_gamma_r10": 0.6097,
+    "fixed_gamma_n10": 0.3953,
+    "dc_primary_r10": 0.6207,
+    "dc_primary_n10": 0.411,
+    "dc1h_r10": 0.6207,
+    "dc1h_n10": 0.411,
+    "dc2h_r10": 0.6166,
+    "dc2h_n10": 0.4016
   }
 }
