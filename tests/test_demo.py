@@ -17,6 +17,24 @@ if str(SRC) not in sys.path:
 
 import demo_ui  # noqa: E402
 
+GATE_LABEL = "Cổng γ_u"
+GATE_USER_4751 = 0.8351
+RANK_1 = "#1/100"
+NDCG_LABEL = "NDCG@10 (1-hop)"
+NDCG_1HOP_INT8 = 0.4110
+PLACES = 3
+COMMA = ","
+DOT = "."
+
+
+def metric_map(at: AppTest) -> dict[str, str]:
+    return {m.label: str(m.value) for m in at.metric}
+
+
+def number(text: str) -> float:
+    return float(text.replace(COMMA, DOT))
+
+
 
 class CodeWalkthroughTests(unittest.TestCase):
     def test_all_code_scenes_parse_and_highlight_cleanly(self) -> None:
@@ -50,8 +68,8 @@ class StreamlitDemoTests(unittest.TestCase):
         self.assertFalse(at.session_state["show_code_qa"])
 
         metric_vals = [str(m.value) for m in at.metric]
-        self.assertTrue(any("0,8351" in v for v in metric_vals), metric_vals)
-        self.assertTrue(any("#1/100" in v for v in metric_vals), metric_vals)
+        self.assertAlmostEqual(number(metric_map(at)[GATE_LABEL]), GATE_USER_4751, places=PLACES)
+        self.assertTrue(any(RANK_1 in v for v in metric_vals), metric_vals)
 
         # Preset #3806 + add contrasting album + enable 2-hop + full catalog
         at.button(key="preset_rock_3806").click().run()
@@ -74,7 +92,7 @@ class StreamlitDemoTests(unittest.TestCase):
 
         at.button(key="footer_next_2").click().run()
         self.assertFalse(at.exception)
-        self.assertTrue(any("0,4110" in str(m.value) for m in at.metric))
+        self.assertAlmostEqual(number(metric_map(at)[NDCG_LABEL]), NDCG_1HOP_INT8, places=PLACES)
 
         at.button(key="top_step_1").click().run()
         self.assertFalse(at.exception)
