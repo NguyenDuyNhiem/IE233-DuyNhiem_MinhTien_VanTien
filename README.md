@@ -90,9 +90,11 @@
 ```text
 IE233-Device-Cloud-GNN/
 ├── README.md
-├── CHAY_DEMO.bat                  # Khởi chạy nhanh ứng dụng Demo Streamlit 1-click trên Windows
+├── CHAY_DEMO.bat                  # Khởi chạy nhanh Demo Streamlit trên Windows (tự tạo .venv, cài gói nhẹ, chọn cổng trống)
+├── CHAY_DEMO.sh                   # Khởi chạy nhanh Demo Streamlit trên macOS / Linux (tương đương CHAY_DEMO.bat)
 ├── .gitattributes                 # Chuẩn hóa xuống dòng LF/CRLF giữa các hệ điều hành
-├── requirements.txt
+├── requirements_demo.txt          # 5 gói nhẹ chỉ để chạy Demo (hỗ trợ Windows, Linux, Mac Apple Silicon & Intel)
+├── requirements.txt               # Đủ thư viện để chạy lại toàn bộ pipeline 01–05
 ├── run_pipeline.py                # Chạy toàn bộ pipeline thực nghiệm từ bước 01 đến 05
 ├── .streamlit/config.toml         # Cấu hình Light Theme học thuật (chạy từ thư mục gốc)
 ├── tests/
@@ -155,6 +157,10 @@ python -u source_code/run_multiseed.py
 # Chạy toàn bộ kiểm thử tự động (15/15: 12 pipeline + 3 demo)
 python -X utf8 -m unittest discover -s tests -v
 
-# Khởi chạy ứng dụng minh họa Streamlit (hoặc nhấp đúp CHAY_DEMO.bat)
+# Khởi chạy nhanh Demo (tự tìm Python 3.10–3.12, tự tạo .venv + cài requirements_demo.txt nếu thiếu, tự mở trình duyệt)
+.\CHAY_DEMO.bat                    # Windows (hoặc nhấp đúp)
+bash CHAY_DEMO.sh                  # macOS / Linux
+
+# Hoặc chạy trực tiếp Streamlit
 streamlit run source_code/06_demo_streamlit.py
 ```
