@@ -1419,7 +1419,7 @@ def render_step_eval() -> None:
             big_g = max(grids, key=lambda x: x["item_emb_int8_kb"])
             l4_note = (
                 f" Lưu ý trung thực: (L=4, d=64) đạt Val NDCG@10 cao hơn ({fmt_vn(l4_g['best_val_ndcg10'], 4)}) cùng kích thước INT8 {fmt_vn(l4_g['item_emb_int8_kb'], 2)} KB, "
-                "nhưng (L=3, d=64) được chọn làm chuẩn LightGCN-3 [6] để giảm chi phí lan truyền trên đồ thị thưa."
+                "nhưng (L=3, d=64) được chọn làm chuẩn LightGCN-3 [8] để giảm chi phí lan truyền trên đồ thị thưa."
                 if l4_g else ""
             )
             st.plotly_chart(eval_figs["grid_study"], width="stretch", config=PLOTLY_CONFIG)

@@ -22,4 +22,4 @@ textColor = "#0F172A"
 gatherUsageStats = false
 
 [server]
-headless = true
+headless = false
