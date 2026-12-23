@@ -21,6 +21,13 @@ docs/
 assets/
 build_report_docx.py
 build_slides_pptx.py
+build_slides_academic.py
+build_slides_mckinsey.py
+build_thuyet_minh_docx.py
+build_thuyet_minh_demo_docx.py
+build_cam_nang_dong_doi.py
+make_demo_ui_map.py
+make_teaching_figs.py
 audit_deliverables.py
 .vscode/
 .idea/
